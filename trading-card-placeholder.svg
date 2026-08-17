@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1260" viewBox="0 0 900 1260">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#83c9e8"/><stop offset="1" stop-color="#f5c98e"/></linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe8a8"/><stop offset=".5" stop-color="#bb7b32"/><stop offset="1" stop-color="#5b2d1d"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-opacity=".35"/></filter>
+  </defs>
+  <rect width="900" height="1260" fill="#171a29"/>
+  <g filter="url(#shadow)">
+    <rect x="35" y="35" width="830" height="1190" rx="48" fill="url(#frame)"/>
+    <rect x="58" y="58" width="784" height="1144" rx="34" fill="#f8f1db"/>
+    <clipPath id="card"><rect x="58" y="58" width="784" height="1144" rx="34"/></clipPath>
+    <g clip-path="url(#card)">
+      <rect x="58" y="58" width="784" height="1144" fill="#f8f1db"/>
+      <rect x="58" y="58" width="784" height="430" fill="url(#sky)"/>
+      <g filter="url(#blur)" opacity=".8">
+        <path d="M0 470 L210 245 350 410 505 205 900 480V560H0Z" fill="#617b86"/>
+        <path d="M0 510 L260 340 450 500 650 300 900 515V590H0Z" fill="#385565"/>
+        <circle cx="710" cy="155" r="72" fill="#fff0ad"/>
+      </g>
+      <rect x="78" y="80" width="744" height="84" rx="22" fill="#26243a" opacity=".95"/>
+      <text x="105" y="137" font-family="sans-serif" font-size="42" font-weight="800" fill="#fff4cf">EMBERFOX</text>
+      <rect x="610" y="94" width="185" height="54" rx="27" fill="#8d4bd1"/>
+      <text x="702" y="130" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="white">✦ EPIC</text>
+      <rect x="93" y="182" width="714" height="28" rx="14" fill="#29273d"/>
+      <rect x="100" y="189" width="526" height="14" rx="7" fill="#ef5b4b"/>
+      <text x="650" y="204" font-family="sans-serif" font-size="22" font-weight="700" fill="#29273d">HP 80 / 100</text>
+      <text x="450" y="380" text-anchor="middle" font-size="190">🦊</text>
+      <text x="450" y="455" text-anchor="middle" font-family="sans-serif" font-size="24" font-style="italic" fill="#fff">A clever flame-tail scout of the high ridges.</text>
+      <rect x="88" y="510" width="724" height="3" fill="#c59657"/>
+      <text x="100" y="555" font-family="sans-serif" font-size="25" font-weight="700" fill="#4b3040">STATS &amp; ABILITIES</text>
+      <g font-family="sans-serif" fill="#29273d">
+        <circle cx="135" cy="620" r="38" fill="#df5149"/><path d="M142 591 L124 619 L135 619 L129 648 L148 616 L137 616 Z" fill="#050505"/>
+        <text x="195" y="615" font-size="30" font-weight="800">POWER 72/100</text><text x="195" y="648" font-size="20">Scorching strikes break icy defenses.</text>
+        <circle cx="135" cy="730" r="38" fill="#f2c84b"/><text x="135" y="744" text-anchor="middle" font-size="36">➤</text>
+        <text x="195" y="725" font-size="30" font-weight="800">SPEED 91/100</text><text x="195" y="758" font-size="20">Dashes through danger before it lands.</text>
+        <circle cx="135" cy="840" r="38" fill="#58ae65"/><text x="135" y="854" text-anchor="middle" font-size="36">✹</text>
+        <text x="195" y="835" font-size="30" font-weight="800">WILD CARD 88/100</text><text x="195" y="868" font-size="20">Turns a lucky spark into a surprise win.</text>
+        <rect x="88" y="905" width="724" height="3" fill="#c59657"/>
+        <circle cx="135" cy="970" r="38" fill="#4d9ed8"/><text x="135" y="984" text-anchor="middle" font-size="36">❄</text>
+        <text x="195" y="955" font-size="30" font-weight="800">WEAKNESS: FROST</text><text x="195" y="985" font-size="20">Cold terrain dims Emberfox’s fiery focus.</text><text x="195" y="1013" font-size="18" fill="#4d6d91">IN FROST: POWER 42/100 · SPEED 58/100 · WILD CARD 36/100</text>
+      </g>
+      <rect x="88" y="1070" width="724" height="88" rx="20" fill="#29273d"/>
+      <text x="450" y="1110" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#f5d98f">MOUNTAIN RUNNER • CARD 001</text>
+      <text x="450" y="1142" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#fff">Placeholder edition</text>
+    </g>
+  </g>
+</svg>
